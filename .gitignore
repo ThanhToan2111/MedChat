@@ -1,0 +1,44 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Environments
+.env
+.venv/
+venv/
+env/
+.python-version
+pip-wheel-metadata/
+
+# Packaging / build
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / outputs
+logs/
+runs/
+*.log
+
+# Model artifacts
+checkpoints_all*/
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db

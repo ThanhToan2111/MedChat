@@ -1,0 +1,5 @@
+PAD_TOKEN = '<pad>'
+EOS_TOKEN = '<eos>'
+SOS_TOKEN = '<sos>'
+ANSWER_TOKEN = '<ans>'
+ENTITY_TOKEN = '<ent>'
